@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinanceBud</title>
+<meta name="description" content="FinanceBud prototype: see your net worth, spending, budgets, goals and investments from every account in one place. Sample data only.">
+<meta property="og:title" content="FinanceBud prototype">
+<meta property="og:description" content="One dashboard for every bank, card, investment, crypto and loan account. Clickable prototype with sample data.">
+<meta name="theme-color" content="#0B0D12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233EE6A8'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%230B0D12'%3EFB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-banner">Prototype with sample data. No real accounts are connected.</div>
+<div class="shell">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div id="scrim" class="scrim" data-act="mobile-nav" hidden></div>
+  <div class="content">
+    <header id="topbar"></header>
+    <main id="main"></main>
+  </div>
+</div>
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
